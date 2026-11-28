@@ -74,7 +74,7 @@ com.hostel
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone <https://github.com/Seeekerror/HostelRoomAllotmentApplication>
 ```
 
 ### 2. Navigate to Project Directory
