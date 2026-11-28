@@ -95,8 +95,8 @@ Update `src/main/resources/application.properties`:
 
 ```properties
 spring.datasource.url=jdbc:mysql://localhost:3306/hostel_db
-spring.datasource.username=YOUR_USERNAME
-spring.datasource.password=YOUR_PASSWORD
+spring.datasource.username=hostel_db
+spring.datasource.password=9874
 
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
